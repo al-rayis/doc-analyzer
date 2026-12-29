@@ -16,7 +16,7 @@ I built this tool to automate document analysis for my research work in semantic
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/doc-analyzer.git
+git clone https://github.com/al-rayis/doc-analyzer.git
 cd doc-analyzer
 
 # Install dependencies
@@ -101,4 +101,8 @@ This is a small, focused tool — not a full document management system. It does
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
+
+## Author
+
+[Abdelrhman Rayis](https://alrayis.com), PhD researcher in the School of Computing and Mathematics, Keele University.
